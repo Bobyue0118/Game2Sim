@@ -26,7 +26,7 @@ This tests how a commitment changes the second batch, conditional on knowing how
 
 Use `env/rules.py` for the game model and `env/detect.py` for sensor thresholds. Recorded body transforms drive the render meshes. Collision shapes are defined separately. The tabletop is a fixed-base simplification. The calibrated camera example is optional. It has no learned weights or access to reset state. The public tools limit the intended interface for cooperative policies and do not isolate untrusted Python.
 
-The contributor reviewed the two videos and the reported results. A direct comparison in the original game and hardware transfer remain open. Detecting an accidental contact between samples would require a higher logging rate. The color and font rasterization can change on a different graphics stack. The reference policy never reads RGB.
+Human contribution record: about 120 minutes on this task, plus a shared 30-minute discussion recorded once across the two tasks. Codex contribution: study design, written-rule source checks, implementation, simulation, graphics, testing, evidence analysis, documentation and submission preparation. The contributor reviewed the two videos and the reported results. A direct comparison in the original game and hardware transfer remain open. Detecting an accidental contact between samples would require a higher logging rate. The color and font rasterization can change on a different graphics stack. The reference policy never reads RGB.
 
 An empty-bench probe can be repeated with `python probe.py`. The measured output is in [results/probe.txt](results/probe.txt). Use [EVIDENCE.md](EVIDENCE.md) for the other commands and checks.
 
