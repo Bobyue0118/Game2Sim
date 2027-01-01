@@ -16,7 +16,7 @@ Split the monster portions (`win`) or swap the second monster portion with the m
 
 One fixed Franka Emika Panda uses its two-finger hand at a single counter. This part needs no travel between stations. MuJoCo 3.3.7 integrates at 500 Hz, the detectors sample at 100 Hz and recordings sample at 20 Hz. Each reset settles for one second before the clock starts. A seed sets the shuffle, the pickup centres and the independent cooker offsets. Development used seeds below 100, paired tests use 100–115 and the extra winning runs use 200–259. No training took place. Keep seeds 1000 and above for training.
 
-**A new policy.** Add `def my_plan(tools):` to [policies/plans.py](policies/plans.py). It is called once, can observe between motions and returns nothing. The three reference scripts have privileged reset geometry. The [RGB baseline](policies/vision.py) uses one picture with a calibrated counter and nominal pickup coordinates. External policies receive the same public tools.
+**A new policy.** Add `def my_plan(tools):` to [policies/plans.py](policies/plans.py). It is called once, can observe between motions and returns nothing. The three reference scripts have privileged reset geometry. All reference trials ran on a Ryzen 7 9700X CPU. The [RGB baseline](policies/vision.py) uses one picture with a calibrated counter and nominal pickup coordinates. External policies receive the same public tools.
 
 - `tools.observe("robot", (1280, 720))` returns RGB bytes as H×W×3, seven joint angles in radians, two finger displacements in metres, simulated seconds, the instruction, end status, the potential hunger value, active cookers and ready dishes. Views are `robot`, `wrist` and `player`.
 - `tools.move((x,y,z), opening, seconds)` commands the downward tool centre and the total jaw aperture (0–0.08 m). Distances are metres in the base frame, x forward, y toward the cookers, z up. Speed limits can lengthen a move. `transfer(source, target)` takes two xyz **support** points. `press(surface)` takes the top of a switch. `wait(seconds)` advances the simulation. Motions block. Compute time is free.
@@ -43,9 +43,18 @@ To try a new function replace `nothing` with its name, for example `from_rgb`. F
 ## Results
 
 <!-- results -->
+| Condition | Plan | Completed | Timeouts | Mean time (s) | Mean score of the game | Mean benchmark score |
+|---|---|---|---|---|---|---|
+| Winning plan | `win` | 16/16 | 0 | 81 | 125 |  |
+| Losing plan | `lose` | 0/16 | 0 | 81.12 | 100 |  |
+| Losing plan, tested rule off | `lose` | 16/16 | 0 | 81.12 | 125 |  |
+| Shortcut | `shortcut` | 0/16 | 16 | 150 | 0 |  |
+| Winning plan, new seeds | `win` | 60/60 | 0 | 81.13 | 125 |  |
 <!-- /results -->
 
-The paired runs, videos and recordings are being prepared.
+- Videos: [Win · 46.25 s](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/win.mp4) · [Loss · 47.45 s](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/lose.mp4). Both are complete trials on seed 100, with a wrist inset. Playback slows for placements and decisions.
+- [Recordings for all 64 paired trials](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/evaluation.zip) · [60 new layouts](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/heldout.zip) · [16 RGB trials](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/camera.zip) · [Checksums](results/artifacts.sha256)
+- All three project checks passed. On all 16 paired seeds the losing plan and its ablation have identical sampled physical trajectories. [Additional checks](EVIDENCE.md) cover the shortcut with its guard removed, a 1 ms integration step and a public camera policy. The latter completed all 16 paired layouts using one image per reset.
 
 ## Work record
 

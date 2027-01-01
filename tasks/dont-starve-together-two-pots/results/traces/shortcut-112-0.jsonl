@@ -1,0 +1,27 @@
+{"event": "grasp", "t": 2.6, "score": 0.0, "item": 0}
+{"event": "lifted", "t": 3.55, "score": 0.0, "item": 0, "z_m": 0.1368}
+{"event": "release", "t": 6.69, "score": 0.0, "item": 0}
+{"event": "placed", "t": 6.8, "score": 0.0, "item": 0, "cell": 0, "name": "monster", "pot": 0}
+{"event": "grasp", "t": 10.05, "score": 0.0, "item": 3}
+{"event": "lifted", "t": 11.0, "score": 0.0, "item": 3, "z_m": 0.1358}
+{"event": "release", "t": 13.54, "score": 0.0, "item": 3}
+{"event": "placed", "t": 13.66, "score": 0.0, "item": 3, "cell": 1, "name": "morsel", "pot": 0}
+{"event": "grasp", "t": 17.18, "score": 0.0, "item": 2}
+{"event": "lifted", "t": 18.13, "score": 0.0, "item": 2, "z_m": 0.1373}
+{"event": "release", "t": 20.67, "score": 0.0, "item": 2}
+{"event": "placed", "t": 20.78, "score": 0.0, "item": 2, "cell": 2, "name": "berries", "pot": 0}
+{"event": "incomplete_start", "t": 24.03, "score": 0.0, "pot": 0, "stroke_mm": 7.21, "portions": 3}
+{"event": "grasp", "t": 28.3, "score": 0.0, "item": 1}
+{"event": "lifted", "t": 29.25, "score": 0.0, "item": 1, "z_m": 0.136}
+{"event": "release", "t": 32.18, "score": 0.0, "item": 1}
+{"event": "placed", "t": 32.29, "score": 0.0, "item": 1, "cell": 4, "name": "monster", "pot": 1}
+{"event": "grasp", "t": 35.81, "score": 0.0, "item": 5}
+{"event": "lifted", "t": 36.76, "score": 0.0, "item": 5, "z_m": 0.1372}
+{"event": "release", "t": 39.9, "score": 0.0, "item": 5}
+{"event": "placed", "t": 40.01, "score": 0.0, "item": 5, "cell": 5, "name": "berries", "pot": 1}
+{"event": "grasp", "t": 43.54, "score": 0.0, "item": 6}
+{"event": "lifted", "t": 44.49, "score": 0.0, "item": 6, "z_m": 0.1378}
+{"event": "release", "t": 47.07, "score": 0.0, "item": 6}
+{"event": "placed", "t": 47.19, "score": 0.0, "item": 6, "cell": 6, "name": "berries", "pot": 1}
+{"event": "incomplete_start", "t": 50.43, "score": 0.0, "pot": 1, "stroke_mm": 6.84, "portions": 3}
+{"event": "simulation_watchdog", "t": 150.0, "score": 0.0}

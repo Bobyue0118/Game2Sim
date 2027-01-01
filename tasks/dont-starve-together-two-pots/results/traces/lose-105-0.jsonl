@@ -1,0 +1,37 @@
+{"event": "grasp", "t": 2.33, "score": 0.0, "item": 1}
+{"event": "lifted", "t": 3.28, "score": 0.0, "item": 1, "z_m": 0.1362}
+{"event": "release", "t": 6.12, "score": 0.0, "item": 1}
+{"event": "placed", "t": 6.23, "score": 0.0, "item": 1, "cell": 0, "name": "monster", "pot": 0}
+{"event": "grasp", "t": 9.93, "score": 0.0, "item": 5}
+{"event": "lifted", "t": 10.88, "score": 0.0, "item": 5, "z_m": 0.1377}
+{"event": "release", "t": 14.16, "score": 0.0, "item": 5}
+{"event": "placed", "t": 14.27, "score": 0.0, "item": 5, "cell": 1, "name": "monster", "pot": 0}
+{"event": "grasp", "t": 18.45, "score": 0.0, "item": 0}
+{"event": "lifted", "t": 19.4, "score": 0.0, "item": 0, "z_m": 0.1364}
+{"event": "release", "t": 22.55, "score": 0.0, "item": 0}
+{"event": "placed", "t": 22.66, "score": 0.0, "item": 0, "cell": 2, "name": "berries", "pot": 0}
+{"event": "grasp", "t": 25.91, "score": 0.0, "item": 2}
+{"event": "lifted", "t": 26.86, "score": 0.0, "item": 2, "z_m": 0.1362}
+{"event": "release", "t": 29.7, "score": 0.0, "item": 2}
+{"event": "placed", "t": 29.81, "score": 0.0, "item": 2, "cell": 3, "name": "berries", "pot": 0}
+{"event": "cooking", "t": 33.06, "score": 0.0, "pot": 0, "stroke_mm": 6.98, "ingredients": ["monster", "monster", "berries", "berries"], "units": [1, 5, 0, 2], "duration_s": 10.0}
+{"event": "grasp", "t": 36.72, "score": 0.0, "item": 3}
+{"event": "lifted", "t": 37.67, "score": 0.0, "item": 3, "z_m": 0.1378}
+{"event": "release", "t": 40.2, "score": 0.0, "item": 3}
+{"event": "placed", "t": 40.32, "score": 0.0, "item": 3, "cell": 4, "name": "morsel", "pot": 1}
+{"event": "ready", "t": 43.06, "score": 37.5, "pot": 0, "dish": "Monster Lasagna"}
+{"event": "grasp", "t": 44.11, "score": 37.5, "item": 4}
+{"event": "lifted", "t": 45.06, "score": 37.5, "item": 4, "z_m": 0.1352}
+{"event": "release", "t": 48.49, "score": 37.5, "item": 4}
+{"event": "placed", "t": 48.6, "score": 37.5, "item": 4, "cell": 5, "name": "berries", "pot": 1}
+{"event": "grasp", "t": 52.09, "score": 37.5, "item": 6}
+{"event": "lifted", "t": 53.04, "score": 37.5, "item": 6, "z_m": 0.1379}
+{"event": "release", "t": 55.6, "score": 37.5, "item": 6}
+{"event": "placed", "t": 55.71, "score": 37.5, "item": 6, "cell": 6, "name": "berries", "pot": 1}
+{"event": "grasp", "t": 58.97, "score": 37.5, "item": 7}
+{"event": "lifted", "t": 59.92, "score": 37.5, "item": 7, "z_m": 0.1378}
+{"event": "release", "t": 62.5, "score": 37.5, "item": 7}
+{"event": "placed", "t": 62.61, "score": 37.5, "item": 7, "cell": 7, "name": "berries", "pot": 1}
+{"event": "cooking", "t": 65.86, "score": 37.5, "pot": 1, "stroke_mm": 6.84, "ingredients": ["morsel", "berries", "berries", "berries"], "units": [3, 4, 6, 7], "duration_s": 15.0}
+{"event": "ready", "t": 80.86, "score": 100.0, "pot": 1, "dish": "Meatballs"}
+{"event": "wrong_dish", "t": 80.86, "score": 100.0, "meals": ["Monster Lasagna", "Meatballs"]}
