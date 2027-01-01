@@ -58,6 +58,6 @@ To try a new function replace `nothing` with its name, for example `from_rgb`. F
 
 ## Work record
 
-- [Bobyue0118](https://github.com/Bobyue0118) proposed this task, selected the scope and authorized submission. Human review of the evidence and human hours are pending confirmation.
+- [Bobyue0118](https://github.com/Bobyue0118) proposed the task, approved its scope and reviewed both seed 100 videos (win and loss) and the reported results. Bobyue0118 agrees to release the contribution under the Apache License 2.0. Human time spent on this task is pending confirmation.
 - Codex assisted with study design, source checks, implementation, simulation, graphics, testing and writing. No core-team implementation help. [Development log and limitations](NOTES.md)
 - An early hand path grazed a neighbouring exhibit. The racks now sit 32 mm farther apart. Rule values were checked against written references. We have no direct game replay, learned-policy results or physical robot test.

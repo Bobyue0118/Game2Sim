@@ -25,7 +25,7 @@ The visual policy reads nominal lid patches. Milk and pickle lids are light, and
 
 Use `env/rules.py` for the game model and `env/detect.py` for sensor thresholds. Recorded body transforms drive the render meshes. Collision shapes are defined separately. The tabletop is a fixed-base simplification. The calibrated camera example is optional. It has no learned weights or access to reset state. The public tools limit the intended interface for cooperative policies and do not isolate untrusted Python.
 
-A direct comparison in the original game, hardware transfer and human sign-off remain open. Detecting an accidental contact between samples would require a higher logging rate. The color and font rasterization can change on a different graphics stack. The reference policy never reads RGB.
+The contributor reviewed the two videos and the reported results. A direct comparison in the original game and hardware transfer remain open. Detecting an accidental contact between samples would require a higher logging rate. The color and font rasterization can change on a different graphics stack. The reference policy never reads RGB.
 
 An empty-bench probe can be repeated with `python probe.py`. The measured output is in [results/probe.txt](results/probe.txt). Use [EVIDENCE.md](EVIDENCE.md) for the other commands and checks.
 
