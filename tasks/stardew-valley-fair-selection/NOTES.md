@@ -23,6 +23,12 @@ The visual policy reads nominal lid patches. Milk and pickle lids are light, and
 
 ## Handoff
 
-Use `env/rules.py` for the game model and `env/detect.py` for sensor thresholds. The recorded transforms include contact geometry, whereas the render meshes are separate. The tabletop is a fixed-base simplification. The calibrated camera example is optional. It has no learned weights or access to reset state. The public tools limit the intended interface for cooperative policies and do not isolate untrusted Python.
+Use `env/rules.py` for the game model and `env/detect.py` for sensor thresholds. Recorded body transforms drive the render meshes. Collision shapes are defined separately. The tabletop is a fixed-base simplification. The calibrated camera example is optional. It has no learned weights or access to reset state. The public tools limit the intended interface for cooperative policies and do not isolate untrusted Python.
 
 A direct comparison in the original game, hardware transfer and human sign-off remain open. Detecting an accidental contact between samples would require a higher logging rate. The color and font rasterization can change on a different graphics stack. The reference policy never reads RGB.
+
+An empty-bench probe can be repeated with `python probe.py`. The measured output is in [results/probe.txt](results/probe.txt). Use [EVIDENCE.md](EVIDENCE.md) for the other commands and checks.
+
+## Shared implementation
+
+The same contributor developed the Panda controller, contact sensors, renderer, recording format and analysis utilities for this and the [two-cooker task](https://github.com/primorLee/Game2Sim/pull/90). Each task carries its own copy to run on a clean checkout without the other PR. They have separate game rules, decisions, layouts, visuals, ablations and outcome traces.

@@ -16,7 +16,7 @@ The [Stardew Valley Fair](https://stardewvalleywiki.com/Stardew_Valley_Fair#Gran
 
 ## Scoring, start, and end
 
-Each layout starts with an empty display and twelve goods. The stock is an experimental choice. Normal [starfruit](https://stardewvalleywiki.com/Starfruit) and [melon](https://stardewvalleywiki.com/Melon) jelly and [pumpkin](https://stardewvalleywiki.com/Pumpkin) pickles sell for 1550, 550 and 690 g respectively. [Preserves](https://stardewvalleywiki.com/Preserves_Jar) double the raw price and add 50. All nine jars are artisan goods. The raw pumpkin (320 g), melon (250 g) and [milk](https://stardewvalleywiki.com/Milk) (125 g) represent vegetable, fruit and animal categories. A repeated product is legal when it is a different unit. One unit cannot occupy two slots. A bell press terminates judging even when the board is incomplete. A timeout awards no judged score.
+Each layout starts with an empty display and twelve goods. The stock is an experimental choice. In this section g denotes gold, the game currency. Normal [starfruit](https://stardewvalleywiki.com/Starfruit) and [melon](https://stardewvalleywiki.com/Melon) jelly and [pumpkin](https://stardewvalleywiki.com/Pumpkin) pickles sell for 1550, 550 and 690 g respectively. [Preserves](https://stardewvalleywiki.com/Preserves_Jar) double the raw price and add 50. All nine jars are artisan goods. The raw pumpkin (320 g), melon (250 g) and [milk](https://stardewvalleywiki.com/Milk) (125 g) represent vegetable, fruit and animal categories. A repeated product is legal when it is a different unit. One unit cannot occupy two slots. A bell press terminates judging even when the board is incomplete. A timeout awards no judged score.
 
 ## Causal checks
 
