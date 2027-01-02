@@ -45,11 +45,11 @@ To try a new function replace `nothing` with its name, for example `from_rgb`. F
 <!-- results -->
 | Condition | Plan | Completed | Timeouts | Mean time (s) | Mean score of the game | Mean benchmark score |
 |---|---|---|---|---|---|---|
-| Winning plan | `win` | 16/16 | 0 | 72.11 | 91 |  |
-| Losing plan | `lose` | 0/16 | 0 | 71.25 | 82 |  |
-| Losing plan, tested rule off | `lose` | 16/16 | 0 | 71.25 | 107 |  |
-| Shortcut | `shortcut` | 0/16 | 0 | 72.17 | 83 |  |
-| Winning plan, new seeds | `win` | 60/60 | 0 | 71.55 | 91 |  |
+| Winning plan | `win` | 16/16 | 0 | 78.93 | 91 |  |
+| Losing plan | `lose` | 0/16 | 0 | 78.07 | 82 |  |
+| Losing plan, tested rule off | `lose` | 16/16 | 0 | 78.07 | 107 |  |
+| Shortcut | `shortcut` | 0/16 | 0 | 78.99 | 83 |  |
+| Winning plan, new seeds | `win` | 60/60 | 0 | 78.36 | 91 |  |
 <!-- /results -->
 
 - Videos: [Win · 41.10 s](https://github.com/Bobyue0118/Game2Sim/releases/download/fair-v1/win.mp4) · [Loss · 41.40 s](https://github.com/Bobyue0118/Game2Sim/releases/download/fair-v1/lose.mp4). Both are complete trials on seed 100, with a wrist inset. Playback slows for placements and decisions.
