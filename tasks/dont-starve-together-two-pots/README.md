@@ -45,11 +45,11 @@ To try a new function replace `nothing` with its name, for example `from_rgb`. F
 <!-- results -->
 | Condition | Plan | Completed | Timeouts | Mean time (s) | Mean score of the game | Mean benchmark score |
 |---|---|---|---|---|---|---|
-| Winning plan | `win` | 16/16 | 0 | 81 | 125 |  |
-| Losing plan | `lose` | 0/16 | 0 | 81.12 | 100 |  |
-| Losing plan, tested rule off | `lose` | 16/16 | 0 | 81.12 | 125 |  |
+| Winning plan | `win` | 16/16 | 0 | 87.78 | 125 |  |
+| Losing plan | `lose` | 0/16 | 0 | 87.91 | 100 |  |
+| Losing plan, tested rule off | `lose` | 16/16 | 0 | 87.91 | 125 |  |
 | Shortcut | `shortcut` | 0/16 | 16 | 150 | 0 |  |
-| Winning plan, new seeds | `win` | 60/60 | 0 | 81.13 | 125 |  |
+| Winning plan, new seeds | `win` | 60/60 | 0 | 87.92 | 125 |  |
 <!-- /results -->
 
 - Videos: [Win · 46.25 s](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/win.mp4) · [Loss · 47.45 s](https://github.com/Bobyue0118/Game2Sim/releases/download/pots-v1/lose.mp4). Both are complete trials on seed 100, with a wrist inset. Playback slows for placements and decisions.
