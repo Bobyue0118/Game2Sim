@@ -123,6 +123,7 @@ class Arm:
         self.lo, self.hi = model.jnt_range[self.joints].T
         self.scratch = mujoco.MjData(model)
         self.grip = OPEN
+        self.requested_opening = MAX_OPENING
         self.target = READY.copy()  # the last joint targets sent, where the next straight move starts
 
     # where the hand is and where it can go
@@ -192,6 +193,7 @@ class Arm:
         self.d.ctrl[self.act[:6]] = q
         if grip is not None:
             self.grip = grip
+            self.requested_opening = min(float(grip), MAX_OPENING) if float(grip) <= MAX_OPENING else MAX_OPENING
         # Station skills use metres for aperture, while the Menagerie servo uses 0..255.
         command = self.grip * OPEN / MAX_OPENING if self.grip <= MAX_OPENING else self.grip
         self.d.ctrl[self.act[6]] = servo_command(command)
@@ -201,7 +203,7 @@ class Arm:
 
     @property
     def opening(self):
-        return self.finger_gap()
+        return self.requested_opening
 
     def segment(self, dst, width, duration):
         # The published-arm controller returns one joint target per control tick.
