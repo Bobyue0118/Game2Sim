@@ -10,18 +10,22 @@
 {"event": "lifted", "t": 19.58, "score": 0.0, "item": 0, "z_m": 0.1376}
 {"event": "release", "t": 22.71, "score": 0.0, "item": 0}
 {"event": "placed", "t": 22.82, "score": 0.0, "item": 0, "cell": 2, "name": "berries", "pot": 0}
-{"event": "incomplete_start", "t": 26.07, "score": 0.0, "pot": 0, "stroke_mm": 6.86, "portions": 3}
-{"event": "grasp", "t": 30.45, "score": 0.0, "item": 5}
-{"event": "lifted", "t": 31.4, "score": 0.0, "item": 5, "z_m": 0.137}
-{"event": "release", "t": 34.23, "score": 0.0, "item": 5}
-{"event": "placed", "t": 34.34, "score": 0.0, "item": 5, "cell": 4, "name": "monster", "pot": 1}
-{"event": "grasp", "t": 37.69, "score": 0.0, "item": 2}
-{"event": "lifted", "t": 38.64, "score": 0.0, "item": 2, "z_m": 0.1361}
-{"event": "release", "t": 41.58, "score": 0.0, "item": 2}
-{"event": "placed", "t": 41.7, "score": 0.0, "item": 2, "cell": 5, "name": "berries", "pot": 1}
-{"event": "grasp", "t": 45.22, "score": 0.0, "item": 6}
-{"event": "lifted", "t": 46.17, "score": 0.0, "item": 6, "z_m": 0.1359}
-{"event": "release", "t": 48.78, "score": 0.0, "item": 6}
-{"event": "placed", "t": 48.89, "score": 0.0, "item": 6, "cell": 6, "name": "berries", "pot": 1}
-{"event": "incomplete_start", "t": 52.14, "score": 0.0, "pot": 1, "stroke_mm": 7.07, "portions": 3}
+{"event": "open_lid", "t": 25.52, "score": 0.0, "pot": 0}
+{"event": "stir", "t": 27.282, "score": 0.0, "pot": 0}
+{"event": "incomplete_start", "t": 29.49, "score": 0.0, "pot": 0, "stroke_mm": 7.2, "portions": 3}
+{"event": "grasp", "t": 33.86, "score": 0.0, "item": 5}
+{"event": "lifted", "t": 34.81, "score": 0.0, "item": 5, "z_m": 0.1358}
+{"event": "release", "t": 37.64, "score": 0.0, "item": 5}
+{"event": "placed", "t": 37.75, "score": 0.0, "item": 5, "cell": 4, "name": "monster", "pot": 1}
+{"event": "grasp", "t": 41.11, "score": 0.0, "item": 2}
+{"event": "lifted", "t": 42.06, "score": 0.0, "item": 2, "z_m": 0.138}
+{"event": "release", "t": 45.0, "score": 0.0, "item": 2}
+{"event": "placed", "t": 45.11, "score": 0.0, "item": 2, "cell": 5, "name": "berries", "pot": 1}
+{"event": "grasp", "t": 48.64, "score": 0.0, "item": 6}
+{"event": "lifted", "t": 49.59, "score": 0.0, "item": 6, "z_m": 0.1378}
+{"event": "release", "t": 52.19, "score": 0.0, "item": 6}
+{"event": "placed", "t": 52.31, "score": 0.0, "item": 6, "cell": 6, "name": "berries", "pot": 1}
+{"event": "open_lid", "t": 55.0, "score": 0.0, "pot": 1}
+{"event": "stir", "t": 56.72, "score": 0.0, "pot": 1}
+{"event": "incomplete_start", "t": 58.92, "score": 0.0, "pot": 1, "stroke_mm": 6.72, "portions": 3}
 {"event": "simulation_watchdog", "t": 150.0, "score": 0.0}

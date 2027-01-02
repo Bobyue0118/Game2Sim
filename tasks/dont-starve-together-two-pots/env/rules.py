@@ -60,6 +60,12 @@ class Game:
     def happen(self, event, **facts):
         if self.over:
             return
+        if event in ("stir", "open_lid"):
+            pot = facts["pot"]
+            if not 0 <= pot < 2:
+                raise ValueError("invalid pot")
+            self.tell(event, **facts)
+            return
         if event in ("placed", "removed"):
             cell, item = facts["cell"], facts["item"]
             if not 0 <= item < 8 or not 0 <= cell < 8:

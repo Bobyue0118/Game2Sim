@@ -15,6 +15,8 @@ def prepare(robot, group=False, underfill=False):
     for pot, batch in enumerate(partition(setup["stock"], group)):
         for j, idx in enumerate(batch[:3] if underfill else batch):
             robot.transfer(setup["sources"][idx], setup["cells"][4 * pot + j])
+        robot.open_lid(pot)
+        robot.stir(pot)
         robot.press(setup["buttons"][pot])
     robot.wait(16.0)
 

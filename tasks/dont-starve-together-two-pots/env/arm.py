@@ -25,6 +25,10 @@ def base_xml(dt=0.002):
     root.find("option").attrib.update(
         timestep=str(dt), cone="elliptic", impratio="10", iterations="50", tolerance="1e-10"
     )
+    visual = root.find("visual")
+    if visual is None:
+        visual = ET.SubElement(root, "visual")
+    ET.SubElement(visual, "global", offwidth="2048", offheight="2048")
     # The render meshes are read by the camera only. Keep all convex contact meshes.
     used = set()
     for body in root.iter("body"):

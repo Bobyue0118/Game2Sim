@@ -10,7 +10,7 @@ One Panda has eight portions to prepare two orders of Meatballs. It must load fo
 
 Split the monster portions (`win`) or swap the second monster portion with the morsel (`lose`). `lose_rule_off` removes just the higher-priority monster recipe. `shortcut` leaves out one berry per pot. It tries both switches with three portions each.
 
-**Progress and actions.** Eight released portions in separate wells and two finished dishes. The three actions are grasping, placing and pressing. [Samples](media/goods.png) · [Contact](media/action.png) · [Workspace RGB](media/robot.png) · [Wrist RGB](media/wrist.png)
+**Progress and actions.** Eight released portions in separate wells, two opened and stirred Crock Pots, and two finished dishes. The four action kinds are opening a lid, stirring, pressing a cooker switch and transporting portions. Grasping and placing are supporting motions and are not counted. [Samples](media/goods.png) · [Contact](media/action.png) · [Workspace RGB](media/robot.png) · [Wrist RGB](media/wrist.png)
 
 ## Environment
 

@@ -33,3 +33,7 @@ An empty-bench probe can be repeated with `python probe.py`. The measured output
 ## Shared implementation
 
 The same contributor developed the Panda controller, contact sensors, renderer, recording format and analysis utilities for this and the [fair-selection task](https://github.com/primorLee/Game2Sim/pull/89). Each task carries its own copy to run on a clean checkout without the other PR. They have separate game rules, decisions, layouts, visuals, ablations and outcome traces.
+
+
+## 2027-01-02 rework
+The winning plan now performs a physical lid-lift path and a circular stir path at each Crock Pot before pressing the start switches. These are logged as `open_lid` and `stir` events. Results must be replayed after this environment and policy change.

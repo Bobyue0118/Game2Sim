@@ -38,6 +38,12 @@ class Tools:
     def press(self, surface):
         self.__station.press(surface)
 
+    def stir(self, pot):
+        self.__station.stir(pot)
+
+    def open_lid(self, pot):
+        self.__station.open_lid(pot)
+
 
 class Station:
     def __init__(self, seed, rules_off=(), dt=0.002, record=True):
@@ -156,12 +162,12 @@ class Station:
         """Agents receive images, joint readings and visible game information."""
         mj.mj_fwdPosition(self.m, self.d)
         if self.visual is None:
-            from env.camera import Camera
+            from env.mujoco_camera import Camera
 
-            self.visual = Camera(self.setup)
+            self.visual = Camera(self.m)
         return {
             "rgb": self.visual.draw(
-                self.d.xpos, self.d.xquat, self.game.events, self.game.seconds, camera, size
+                self.d, camera, size
             ),
             "joints": self.d.qpos[:9].copy(),
             "seconds": self.game.seconds,
@@ -220,6 +226,28 @@ class Station:
         self.move((x, y, top - 0.004), 0.006, 0.56, "press")
         self.move((x, y, top - 0.004), 0.006, 0.28, "hold control")
         self.move((x, y, 0.20), 0.006, 0.78, "release control")
+
+    def stir(self, pot):
+        """Stir one Crock Pot with the robot hand. The circular path is physical motion."""
+        if not 0 <= pot < len(self.setup["trays"]):
+            raise ValueError("unknown pot")
+        x, y, z = self.setup["trays"][pot]
+        radius = 0.024
+        import math
+        for i in range(9):
+            a = 2 * math.pi * i / 8
+            self.move((x + radius * math.cos(a), y + radius * math.sin(a), z + 0.055), 0.018, 0.16, "stir")
+        self.game.happen("stir", pot=pot)
+
+    def open_lid(self, pot):
+        """Lift and replace the Crock Pot lid area before the ingredients are committed."""
+        if not 0 <= pot < len(self.setup["trays"]):
+            raise ValueError("unknown pot")
+        x, y, z = self.setup["trays"][pot]
+        self.move((x, y, z + 0.18), 0.077, 0.6, "approach lid")
+        self.move((x, y, z + 0.13), 0.020, 0.45, "open lid")
+        self.move((x, y, z + 0.18), 0.020, 0.45, "lift lid")
+        self.game.happen("open_lid", pot=pot)
 
     def play(self, policy, name, directory=None):
         g = self.game
