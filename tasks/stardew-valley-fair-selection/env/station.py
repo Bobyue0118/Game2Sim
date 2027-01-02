@@ -156,12 +156,12 @@ class Station:
         """Agents receive images, joint readings and visible game information."""
         mj.mj_fwdPosition(self.m, self.d)
         if self.visual is None:
-            from env.camera import Camera
+            from env.mujoco_camera import Camera
 
-            self.visual = Camera(self.setup)
+            self.visual = Camera(self.m)
         return {
             "rgb": self.visual.draw(
-                self.d.xpos, self.d.xquat, self.game.events, self.game.seconds, camera, size
+                self.d, camera, size
             ),
             "joints": self.d.qpos[:9].copy(),
             "seconds": self.game.seconds,
