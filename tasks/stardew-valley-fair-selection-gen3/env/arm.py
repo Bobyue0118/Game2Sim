@@ -167,11 +167,14 @@ def hand_pose(grip):
     return np.array([np.interp(centres, openings, rows[:, k]) for k in range(rows.shape[1])])
 
 
-GRIP_Z = 0.085
+GRIP_Z = 0.040
+GRASP_WIDTH = 0.040
 WRIST_BODY = 'allegro/palm'
 
 
 class Arm:
+    GRASP_WIDTH = GRASP_WIDTH
+
     def __init__(self, model, data):
         self.m, self.d = model, data
         self.joints = [model.joint(f"joint_{i}").id for i in range(1, 8)]
@@ -263,7 +266,9 @@ class Arm:
         self.d.ctrl[self.act] = q
         if grip is not None:
             self.grip = grip
-        self.d.ctrl[self.hand_act] = hand_pose(self.grip)
+        # Station skills use metres for aperture, while hand_pose uses 0..255.
+        command = self.grip * OPEN / MAX_OPENING if self.grip <= MAX_OPENING else self.grip
+        self.d.ctrl[self.hand_act] = hand_pose(command)
 
     def drive(self, q, width):
         self.command(q, width)
@@ -275,10 +280,11 @@ class Arm:
     def segment(self, dst, width, duration):
         # The published-arm controller returns one joint target per control tick.
         import numpy as _np
-        targets = self.line(_np.asarray(dst, float), 0.0)
-        substeps = max(1, round(0.06 / self.m.opt.timestep))
+        targets = self.line(_np.asarray(dst, float), 0.0, q0=self.target)
+        substeps = max(1, round(0.03 / self.m.opt.timestep))
         for q in targets:
             self.command(q, width)
+            self.target = q
             for _ in range(substeps):
                 yield
 

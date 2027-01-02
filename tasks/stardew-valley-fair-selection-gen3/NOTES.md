@@ -36,3 +36,7 @@ The same contributor developed the Panda controller, contact sensors, renderer, 
 
 ## 2027-01-02 rework
 This folder uses the published Kinova Gen3 model and keeps the same seed, scene and rules as the Panda folder. The controller and full trial replay still need a final pass before the PR can be marked ready.
+
+## 2027-01-02 controller update
+
+The task skills express the hand aperture in metres, while the Allegro controller accepts a 0–255 command. The adapter now performs that conversion and accepts two or more contacting finger bodies for a multi-finger pinch. The model reaches the fair work area and can lift individual exhibits on isolated seeds. Full 16-seed and 60-seed replay is still pending because neighbouring exhibits can be touched during the current Allegro approach. This folder is not marked ready.
