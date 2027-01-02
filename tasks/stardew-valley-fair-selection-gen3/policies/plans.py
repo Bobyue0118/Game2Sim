@@ -12,6 +12,8 @@ def display(robot, by_price=False, reuse=False):
     for cell, item in enumerate(ids):
         start = setup["cells"][7] if reuse and cell == 8 else setup["sources"][item]
         robot.transfer(start, setup["cells"][cell])
+    robot.press_score_card(setup["buttons"][1])
+    robot.press_category_selector(setup["buttons"][2])
     robot.press(setup["buttons"][0])
 
 

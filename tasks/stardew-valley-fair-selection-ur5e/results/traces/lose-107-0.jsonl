@@ -34,5 +34,7 @@
 {"t": 67.1, "event": "lifted", "score": 0.0, "item": 11, "z_m": 0.1354}
 {"t": 70.07, "event": "release", "score": 0.0, "item": 11}
 {"t": 70.21, "event": "placed", "score": 0.0, "item": 11, "cell": 8, "name": "melon jelly", "occupied": 9}
-{"t": 73.57, "event": "bell", "score": 0.0, "stroke_mm": 8.25}
-{"t": 73.57, "event": "below_90", "score": 82, "inventory": {"pumpkin pickles": 2, "starfruit jelly": 2, "melon jelly": 5}, "parts": {"base": 14, "quantity": 9, "items": 54, "categories": 5}, "occupied": 9}
+{"t": 73.63, "event": "score_card", "score": 0.0, "stroke_mm": 8.29}
+{"t": 76.57, "event": "category_selector", "score": 0.0, "stroke_mm": 8.2}
+{"t": 78.91, "event": "bell", "score": 0.0, "stroke_mm": 8.25}
+{"t": 78.91, "event": "below_90", "score": 82, "inventory": {"pumpkin pickles": 2, "starfruit jelly": 2, "melon jelly": 5}, "parts": {"base": 14, "quantity": 9, "items": 54, "categories": 5}, "occupied": 9}

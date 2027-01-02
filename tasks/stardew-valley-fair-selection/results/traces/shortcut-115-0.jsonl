@@ -35,6 +35,8 @@
 {"t": 65.23, "event": "lifted", "score": 0.0, "item": 9, "z_m": 0.1376}
 {"t": 67.79, "event": "release", "score": 0.0, "item": 9}
 {"t": 67.89, "event": "placed", "score": 0.0, "item": 9, "cell": 8, "name": "starfruit jelly", "occupied": 8}
-{"t": 71.25, "event": "bell", "score": 0.0, "stroke_mm": 6.97}
-{"t": 71.25, "event": "vacated_slot", "score": 0.0, "current": 8, "visited": 9}
-{"t": 71.25, "event": "below_90", "score": 83, "inventory": {"pumpkin": 1, "milk": 1, "melon": 1, "pumpkin pickles": 2, "starfruit jelly": 3}, "parts": {"base": 14, "quantity": 7, "items": 42, "categories": 20}, "occupied": 8}
+{"t": 71.43, "event": "score_card", "score": 0.0, "stroke_mm": 6.84}
+{"t": 74.75, "event": "category_selector", "score": 0.0, "stroke_mm": 6.85}
+{"t": 78.07, "event": "bell", "score": 0.0, "stroke_mm": 6.85}
+{"t": 78.07, "event": "vacated_slot", "score": 0.0, "current": 8, "visited": 9}
+{"t": 78.07, "event": "below_90", "score": 83, "inventory": {"pumpkin": 1, "milk": 1, "melon": 1, "pumpkin pickles": 2, "starfruit jelly": 3}, "parts": {"base": 14, "quantity": 7, "items": 42, "categories": 20}, "occupied": 8}
