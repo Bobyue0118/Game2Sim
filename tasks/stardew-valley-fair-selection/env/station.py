@@ -38,6 +38,12 @@ class Tools:
     def press(self, surface):
         self.__station.press(surface)
 
+    def press_score_card(self, surface):
+        self.__station.press(surface, "score_card")
+
+    def press_category_selector(self, surface):
+        self.__station.press(surface, "category_selector")
+
 
 class Station:
     def __init__(self, seed, rules_off=(), dt=0.002, record=True):
@@ -135,7 +141,8 @@ class Station:
             stroke = d.qpos[9 + i]
             hit = pressed(stroke, bool(self.fingers & contact.get(gid, set())))
             if self.buttons[i].step(interval, hit) == "began":
-                g.happen("bell", stroke_mm=round(1000 * float(stroke), 2))
+                event = ("bell", "score_card", "category_selector")[i]
+                g.happen(event, stroke_mm=round(1000 * float(stroke), 2))
 
     def _step(self):
         mj.mj_step(self.m, self.d)
@@ -213,7 +220,13 @@ class Station:
         self.move((a, b, c + grip_z + 0.003), 0.077, 0.64, "release")
         self.move((a, b, high), 0.077, 0.8, "withdraw")
 
-    def press(self, surface):
+    def press_score_card(self, surface):
+        self.press(surface, "score_card")
+
+    def press_category_selector(self, surface):
+        self.press(surface, "category_selector")
+
+    def press(self, surface, event="bell"):
         x, y, top = surface
         self.move((x, y, 0.20), 0.006, 1.0, "approach control")
         self.move((x, y, top + 0.031), 0.006, 0.7, "align control")

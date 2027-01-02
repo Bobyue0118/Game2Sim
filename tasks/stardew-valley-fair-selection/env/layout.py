@@ -38,7 +38,7 @@ def build(seed):
         stock=stock,
         sources=sources,
         cells=cells,
-        buttons=[[0.217, 0.30, 0.077]],
+        buttons=[[0.22, 0.30, 0.077], [0.22, 0.20, 0.077], [0.22, 0.40, 0.077]],
         trays=[[x, y, 0.025]],
     )
 

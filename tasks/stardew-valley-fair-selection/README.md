@@ -10,7 +10,7 @@ A Panda has twelve goods and nine places on a fair stand. To win first place, it
 
 Choose the nine by display score (`win`) or by sale price (`lose`). Both enumerate the same subsets. `lose_rule_off` gives a repeated category the same bonus as a new one, still capped at 30. `shortcut` moves one jar from well 8 to well 9, leaving a gap.
 
-**Progress and actions.** Nine released exhibits in separate wells, followed by a bell press. The three actions are grasping, placing and pressing. [Samples](media/goods.png) · [Contact](media/action.png) · [Workspace RGB](media/robot.png) · [Wrist RGB](media/wrist.png)
+**Progress and actions.** Nine released exhibits in separate wells, followed by a bell press. The counted actions are pressing the score card, pressing the category selector and pressing the judging bell. Grasping and placing support the display and are not counted. [Samples](media/goods.png) · [Contact](media/action.png) · [Workspace RGB](media/robot.png) · [Wrist RGB](media/wrist.png)
 
 ## Environment
 

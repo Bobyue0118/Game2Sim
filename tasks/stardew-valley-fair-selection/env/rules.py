@@ -87,6 +87,8 @@ class Game:
                 raise ValueError("removal disagrees with current board")
             del self.board[cell]
             self.tell(event, **facts, occupied=len(self.board))
+        elif event in ("score_card", "category_selector"):
+            self.tell(event, **facts)
         elif event == "bell":
             self.tell(event, **facts)
             if self.visits != self.board:
