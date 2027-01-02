@@ -192,7 +192,9 @@ class Arm:
         self.d.ctrl[self.act[:6]] = q
         if grip is not None:
             self.grip = grip
-        self.d.ctrl[self.act[6]] = servo_command(self.grip)
+        # Station skills use metres for aperture, while the Menagerie servo uses 0..255.
+        command = self.grip * OPEN / MAX_OPENING if self.grip <= MAX_OPENING else self.grip
+        self.d.ctrl[self.act[6]] = servo_command(command)
 
     def drive(self, q, width):
         self.command(q, width)
@@ -204,10 +206,11 @@ class Arm:
     def segment(self, dst, width, duration):
         # The published-arm controller returns one joint target per control tick.
         import numpy as _np
-        targets = self.line(_np.asarray(dst, float), 0.0)
-        substeps = max(1, round(0.06 / self.m.opt.timestep))
+        targets = self.line(_np.asarray(dst, float), 0.0, q0=self.target)
+        substeps = max(1, round(0.03 / self.m.opt.timestep))
         for q in targets:
             self.command(q, width)
+            self.target = q
             for _ in range(substeps):
                 yield
 

@@ -116,7 +116,7 @@ class Station:
             body = self.objects[i]
             pos = body.xpos
             fingers = {self.m.geom_bodyid[k] for k in touch & self.fingers}
-            grip = self.grasps[i].step(interval, len(fingers) == 2)
+            grip = self.grasps[i].step(interval, len(fingers) >= 2)
             if grip == "began":
                 g.tell("grasp", item=i)
             if grip == "ended":
@@ -228,7 +228,7 @@ class Station:
         high = 0.20
         self.move((x, y, high), 0.077, 1.0, "approach")
         self.move((x, y, z + grip_z), 0.077, 0.8, "lower to sample")
-        self.move((x, y, z + grip_z), 0.003, 0.65, "grasp")
+        self.move((x, y, z + grip_z), getattr(self.arm, "GRASP_WIDTH", 0.003), 0.65, "grasp")
         self.move((x, y, high), 0.003, 0.85, "lift")
         self.move((a, b, high), 0.003, 0.98, "transport")
         self.move((a, b, c + grip_z + 0.003), 0.003, 0.86, "place")
